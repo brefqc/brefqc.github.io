@@ -206,3 +206,22 @@ footer.site a:hover{color:var(--sand)}
 
 /* Espace des milliers : environ 0,18 em (U+2007 est trop large dans Plus Jakarta Sans) */
 .mil{display:inline-block;width:.18em;overflow:hidden}
+
+/* ---- Statistiques, consentement, publicité et partage (ajout du 23 déc. 2026) ---- */
+.annonce[hidden]{display:none}
+.annonce{max-width:720px;margin:36px auto 0;text-align:center}
+.annonce-accueil{max-width:970px;margin:48px auto 0}
+.annonce-mention{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.annonce.apercu{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:28px 12px}
+.consentement{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--ink);color:var(--cream);border-top:3px solid var(--carmin)}
+.consentement-in{display:flex;gap:24px;align-items:center;justify-content:space-between;padding-top:16px;padding-bottom:16px}
+.consentement p{margin:0;font-size:15px;line-height:1.5;max-width:760px}
+.consentement a{text-decoration:underline;color:var(--sand)}
+.consentement-boutons{display:flex;gap:10px;flex:none}
+.consentement .bouton{cursor:pointer;border:1px solid var(--cream);font:inherit;font-weight:700;font-size:15px}
+.consentement .bouton.clair{background:transparent;color:var(--cream);border-color:var(--cream)}
+.consentement .bouton:not(.clair){background:var(--cream);color:var(--ink)}
+p.partage a,p.partage button.copier{color:var(--ink);text-decoration:underline;text-underline-offset:3px;font:inherit}
+p.partage button.copier{background:none;border:0;padding:0;cursor:pointer}
+p.partage a:hover,p.partage button.copier:hover{color:var(--carmin)}
+@media (max-width:700px){.consentement-in{flex-direction:column;align-items:stretch;gap:12px}.consentement-boutons .bouton{flex:1}}
