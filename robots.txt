@@ -1,0 +1,9 @@
+# Prototype local non publié : on bloque l'indexation.
+User-agent: *
+Disallow: /
+
+# Lors d'une vraie mise en ligne :
+# User-agent: *
+# Allow: /
+# Sitemap: https://brefqc.github.io/sitemap.xml
+# Sitemap: https://brefqc.github.io/sitemap-news.xml

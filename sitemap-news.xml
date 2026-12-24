@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url>
+    <loc>https://brefqc.github.io/ce-qui-change-au-quebec-1er-janvier-2027.html</loc>
+    <news:news>
+      <news:publication><news:name>Bref QC</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Ce qui change au Québec autour du 1er janvier 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://brefqc.github.io/assurance-et-rrq-deux-changements-1er-janvier-2027.html</loc>
+    <news:news>
+      <news:publication><news:name>Bref QC</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Assurance et RRQ : deux changements pour votre portefeuille le 1er janvier</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://brefqc.github.io/cegeps-sous-pression-travail-insecurite-alimentaire-greve.html</loc>
+    <news:news>
+      <news:publication><news:name>Bref QC</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>Cégeps sous pression : travail, insécurité alimentaire et grève le 29 janvier</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://brefqc.github.io/defis-viraux-deces-jeunes-etude-mcgill.html</loc>
+    <news:news>
+      <news:publication><news:name>Bref QC</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Défis viraux : au moins 45 décès chez les jeunes dans le monde, selon une étude de McGill</news:title>
+    </news:news>
+  </url>
+</urlset>
